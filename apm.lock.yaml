@@ -53,7 +53,7 @@ dependencies:
   name: mcp-hybridflow
   host: github.com
   resolved_commit: e84f3749a6af828c08dfc17e0ee45fbe78011d29
-  resolved_ref: v2.2.0
+  resolved_ref: e84f3749a6af828c08dfc17e0ee45fbe78011d29
   version: 2.2.0
   package_type: apm_package
   content_hash: sha256:e5cefdf9f8927b86d1406729156409a321b778fc01d2932804aefe76fb691bda
@@ -82,12 +82,37 @@ dependencies:
     .claude/skills/archdia/SKILL.md: sha256:7cd49fe1bbc061c3980705e31b61e12fa8683d2ede7453ef21bb6e3320609c29
     .claude/skills/archdia/apm.yml: sha256:4452a494578f0170f5fdf464f08fa35d6eb203c173642df9946937387e54f3c6
   content_hash: sha256:ef021d3f7d7131fab31ccb565d5fc35b4610d405589fae2f63bde500ab0c6111
+- repo_url: kiao-lp/skill-beautiful-prose
+  alias: beautiful-prose
+  name: beautiful-prose
+  host: github.com
+  resolved_commit: 1a4effab0170c35776666069a202e8bd3d7845f6
+  resolved_ref: v1.0.0
+  version: 1.0.0
+  package_type: hybrid
+  deployed_files:
+  - .agents/skills/beautiful-prose
+  - .agents/skills/beautiful-prose/LICENSE
+  - .agents/skills/beautiful-prose/SKILL.md
+  - .agents/skills/beautiful-prose/apm.yml
+  - .claude/skills/beautiful-prose
+  - .claude/skills/beautiful-prose/LICENSE
+  - .claude/skills/beautiful-prose/SKILL.md
+  - .claude/skills/beautiful-prose/apm.yml
+  deployed_file_hashes:
+    .agents/skills/beautiful-prose/LICENSE: sha256:4948e231a61cf3e1a9fc60ef553994324f2e9f6c6d29aa9d267f55131e158c3a
+    .agents/skills/beautiful-prose/SKILL.md: sha256:1a45dbe99f4eb7447390d738f7776b4d5a7f979dd2669c450daf2f5daa3e84de
+    .agents/skills/beautiful-prose/apm.yml: sha256:125624d0f8fd6cc2e9d48892c7d819a869055a9c860d54e58c1a4abc093d44b8
+    .claude/skills/beautiful-prose/LICENSE: sha256:4948e231a61cf3e1a9fc60ef553994324f2e9f6c6d29aa9d267f55131e158c3a
+    .claude/skills/beautiful-prose/SKILL.md: sha256:1a45dbe99f4eb7447390d738f7776b4d5a7f979dd2669c450daf2f5daa3e84de
+    .claude/skills/beautiful-prose/apm.yml: sha256:125624d0f8fd6cc2e9d48892c7d819a869055a9c860d54e58c1a4abc093d44b8
+  content_hash: sha256:03ff05befd351fe867c6ea2e49e42954e802004df4358953785fbd9c4f2c1fc4
 - repo_url: kiao-lp/skill-hybridflow
   alias: hybridflow
   name: hybridflow
   host: github.com
   resolved_commit: e7f8ff8a7a3c92e9f70ec8960f3c720c39a962d7
-  resolved_ref: v1.2.0
+  resolved_ref: e7f8ff8a7a3c92e9f70ec8960f3c720c39a962d7
   version: 1.2.0
   package_type: hybrid
   deployed_files:
@@ -335,6 +360,42 @@ deployments:
   - kiao-lp/skill-archdia
   active_owner: kiao-lp/skill-archdia
   content_hash: sha256:4452a494578f0170f5fdf464f08fa35d6eb203c173642df9946937387e54f3c6
+- kind: project-relative
+  target: claude
+  value: .claude/skills/beautiful-prose
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-beautiful-prose
+  active_owner: kiao-lp/skill-beautiful-prose
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/beautiful-prose/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-beautiful-prose
+  active_owner: kiao-lp/skill-beautiful-prose
+  content_hash: sha256:4948e231a61cf3e1a9fc60ef553994324f2e9f6c6d29aa9d267f55131e158c3a
+- kind: project-relative
+  target: claude
+  value: .claude/skills/beautiful-prose/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-beautiful-prose
+  active_owner: kiao-lp/skill-beautiful-prose
+  content_hash: sha256:1a45dbe99f4eb7447390d738f7776b4d5a7f979dd2669c450daf2f5daa3e84de
+- kind: project-relative
+  target: claude
+  value: .claude/skills/beautiful-prose/apm.yml
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-beautiful-prose
+  active_owner: kiao-lp/skill-beautiful-prose
+  content_hash: sha256:125624d0f8fd6cc2e9d48892c7d819a869055a9c860d54e58c1a4abc093d44b8
 - kind: project-relative
   target: claude
   value: .claude/skills/hybridflow
@@ -713,6 +774,42 @@ deployments:
   - kiao-lp/skill-archdia
   active_owner: kiao-lp/skill-archdia
   content_hash: sha256:4452a494578f0170f5fdf464f08fa35d6eb203c173642df9946937387e54f3c6
+- kind: project-relative
+  target: codex
+  value: .agents/skills/beautiful-prose
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-beautiful-prose
+  active_owner: kiao-lp/skill-beautiful-prose
+  content_hash: null
+- kind: project-relative
+  target: codex
+  value: .agents/skills/beautiful-prose/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-beautiful-prose
+  active_owner: kiao-lp/skill-beautiful-prose
+  content_hash: sha256:4948e231a61cf3e1a9fc60ef553994324f2e9f6c6d29aa9d267f55131e158c3a
+- kind: project-relative
+  target: codex
+  value: .agents/skills/beautiful-prose/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-beautiful-prose
+  active_owner: kiao-lp/skill-beautiful-prose
+  content_hash: sha256:1a45dbe99f4eb7447390d738f7776b4d5a7f979dd2669c450daf2f5daa3e84de
+- kind: project-relative
+  target: codex
+  value: .agents/skills/beautiful-prose/apm.yml
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-beautiful-prose
+  active_owner: kiao-lp/skill-beautiful-prose
+  content_hash: sha256:125624d0f8fd6cc2e9d48892c7d819a869055a9c860d54e58c1a4abc093d44b8
 - kind: project-relative
   target: codex
   value: .agents/skills/hybridflow
