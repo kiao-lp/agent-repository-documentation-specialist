@@ -41,14 +41,10 @@ dependencies:
   deployed_files:
   - .agents/skills/repository-documentation-guidance
   - .agents/skills/repository-documentation-guidance/SKILL.md
-  - .claude/rules/documentation-presentation.md
-  - .claude/rules/repository-documentation.md
   - .claude/skills/repository-documentation-guidance
   - .claude/skills/repository-documentation-guidance/SKILL.md
   deployed_file_hashes:
     .agents/skills/repository-documentation-guidance/SKILL.md: sha256:3747d19a8173d51843caa1ae7bd18afbd5d6a09fe206d3abeb2323da7a762ef5
-    .claude/rules/documentation-presentation.md: sha256:7d41cf0b749f9ec336430516399b711031addf815e3264d8598a840dba7dde5d
-    .claude/rules/repository-documentation.md: sha256:a385ee9844704a9c49e4d09ab0ca1c765173b3a8f88846d2cd36c024a9c59327
     .claude/skills/repository-documentation-guidance/SKILL.md: sha256:3747d19a8173d51843caa1ae7bd18afbd5d6a09fe206d3abeb2323da7a762ef5
   source: local
   local_path: ./.apm/resources/repository-documentation-guidance
@@ -107,9 +103,9 @@ dependencies:
   alias: beautiful-prose
   name: beautiful-prose
   host: github.com
-  resolved_commit: 1a4effab0170c35776666069a202e8bd3d7845f6
-  resolved_ref: v1.0.0
-  version: 1.0.0
+  resolved_commit: 751e013a918b9797122d2b685c6d3d32ed4866a8
+  resolved_ref: v2.0.0
+  version: 2.0.0
   package_type: hybrid
   deployed_files:
   - .agents/skills/beautiful-prose
@@ -122,12 +118,12 @@ dependencies:
   - .claude/skills/beautiful-prose/apm.yml
   deployed_file_hashes:
     .agents/skills/beautiful-prose/LICENSE: sha256:4948e231a61cf3e1a9fc60ef553994324f2e9f6c6d29aa9d267f55131e158c3a
-    .agents/skills/beautiful-prose/SKILL.md: sha256:1a45dbe99f4eb7447390d738f7776b4d5a7f979dd2669c450daf2f5daa3e84de
-    .agents/skills/beautiful-prose/apm.yml: sha256:125624d0f8fd6cc2e9d48892c7d819a869055a9c860d54e58c1a4abc093d44b8
+    .agents/skills/beautiful-prose/SKILL.md: sha256:f12d250349463bf868c278cf701a673446ea7090dc749386aa494f0fa5f6673b
+    .agents/skills/beautiful-prose/apm.yml: sha256:b0914eeb3a5587a944ce4a822f845335e9983654802104801a9c50ed5c011e3b
     .claude/skills/beautiful-prose/LICENSE: sha256:4948e231a61cf3e1a9fc60ef553994324f2e9f6c6d29aa9d267f55131e158c3a
-    .claude/skills/beautiful-prose/SKILL.md: sha256:1a45dbe99f4eb7447390d738f7776b4d5a7f979dd2669c450daf2f5daa3e84de
-    .claude/skills/beautiful-prose/apm.yml: sha256:125624d0f8fd6cc2e9d48892c7d819a869055a9c860d54e58c1a4abc093d44b8
-  content_hash: sha256:dae0c4b0228e42286da8747dc06a33782161372c69b9634f44487542d7d15c31
+    .claude/skills/beautiful-prose/SKILL.md: sha256:f12d250349463bf868c278cf701a673446ea7090dc749386aa494f0fa5f6673b
+    .claude/skills/beautiful-prose/apm.yml: sha256:b0914eeb3a5587a944ce4a822f845335e9983654802104801a9c50ed5c011e3b
+  content_hash: sha256:9faa1062654767d2f93358ec1be94b2acaf1869d6044d90fb88aa32f039c87c1
   package_targets:
   - claude
   - codex
@@ -351,24 +347,6 @@ deployments:
   content_hash: sha256:8af92972b216c8c2d9d9a4d53b87725a2d0985f0234f6c9834dc6a0d155d95ca
 - kind: project-relative
   target: claude
-  value: .claude/rules/documentation-presentation.md
-  runtime: null
-  scope: project
-  owners:
-  - ./.apm/resources/repository-documentation-guidance
-  active_owner: ./.apm/resources/repository-documentation-guidance
-  content_hash: sha256:7d41cf0b749f9ec336430516399b711031addf815e3264d8598a840dba7dde5d
-- kind: project-relative
-  target: claude
-  value: .claude/rules/repository-documentation.md
-  runtime: null
-  scope: project
-  owners:
-  - ./.apm/resources/repository-documentation-guidance
-  active_owner: ./.apm/resources/repository-documentation-guidance
-  content_hash: sha256:a385ee9844704a9c49e4d09ab0ca1c765173b3a8f88846d2cd36c024a9c59327
-- kind: project-relative
-  target: claude
   value: .claude/skills/archdia
   runtime: null
   scope: project
@@ -429,7 +407,7 @@ deployments:
   owners:
   - kiao-lp/skill-beautiful-prose
   active_owner: kiao-lp/skill-beautiful-prose
-  content_hash: sha256:1a45dbe99f4eb7447390d738f7776b4d5a7f979dd2669c450daf2f5daa3e84de
+  content_hash: sha256:f12d250349463bf868c278cf701a673446ea7090dc749386aa494f0fa5f6673b
 - kind: project-relative
   target: claude
   value: .claude/skills/beautiful-prose/apm.yml
@@ -438,7 +416,7 @@ deployments:
   owners:
   - kiao-lp/skill-beautiful-prose
   active_owner: kiao-lp/skill-beautiful-prose
-  content_hash: sha256:125624d0f8fd6cc2e9d48892c7d819a869055a9c860d54e58c1a4abc093d44b8
+  content_hash: sha256:b0914eeb3a5587a944ce4a822f845335e9983654802104801a9c50ed5c011e3b
 - kind: project-relative
   target: claude
   value: .claude/skills/hybridflow
@@ -852,7 +830,7 @@ deployments:
   owners:
   - kiao-lp/skill-beautiful-prose
   active_owner: kiao-lp/skill-beautiful-prose
-  content_hash: sha256:1a45dbe99f4eb7447390d738f7776b4d5a7f979dd2669c450daf2f5daa3e84de
+  content_hash: sha256:f12d250349463bf868c278cf701a673446ea7090dc749386aa494f0fa5f6673b
 - kind: project-relative
   target: codex
   value: .agents/skills/beautiful-prose/apm.yml
@@ -861,7 +839,7 @@ deployments:
   owners:
   - kiao-lp/skill-beautiful-prose
   active_owner: kiao-lp/skill-beautiful-prose
-  content_hash: sha256:125624d0f8fd6cc2e9d48892c7d819a869055a9c860d54e58c1a4abc093d44b8
+  content_hash: sha256:b0914eeb3a5587a944ce4a822f845335e9983654802104801a9c50ed5c011e3b
 - kind: project-relative
   target: codex
   value: .agents/skills/hybridflow
