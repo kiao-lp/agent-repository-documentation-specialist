@@ -41,10 +41,14 @@ dependencies:
   deployed_files:
   - .agents/skills/repository-documentation-guidance
   - .agents/skills/repository-documentation-guidance/SKILL.md
+  - .claude/rules/documentation-presentation.md
+  - .claude/rules/repository-documentation.md
   - .claude/skills/repository-documentation-guidance
   - .claude/skills/repository-documentation-guidance/SKILL.md
   deployed_file_hashes:
     .agents/skills/repository-documentation-guidance/SKILL.md: sha256:3747d19a8173d51843caa1ae7bd18afbd5d6a09fe206d3abeb2323da7a762ef5
+    .claude/rules/documentation-presentation.md: sha256:7d41cf0b749f9ec336430516399b711031addf815e3264d8598a840dba7dde5d
+    .claude/rules/repository-documentation.md: sha256:a385ee9844704a9c49e4d09ab0ca1c765173b3a8f88846d2cd36c024a9c59327
     .claude/skills/repository-documentation-guidance/SKILL.md: sha256:3747d19a8173d51843caa1ae7bd18afbd5d6a09fe206d3abeb2323da7a762ef5
   source: local
   local_path: ./.apm/resources/repository-documentation-guidance
@@ -345,6 +349,24 @@ deployments:
   - .
   active_owner: .
   content_hash: sha256:8af92972b216c8c2d9d9a4d53b87725a2d0985f0234f6c9834dc6a0d155d95ca
+- kind: project-relative
+  target: claude
+  value: .claude/rules/documentation-presentation.md
+  runtime: null
+  scope: project
+  owners:
+  - ./.apm/resources/repository-documentation-guidance
+  active_owner: ./.apm/resources/repository-documentation-guidance
+  content_hash: sha256:7d41cf0b749f9ec336430516399b711031addf815e3264d8598a840dba7dde5d
+- kind: project-relative
+  target: claude
+  value: .claude/rules/repository-documentation.md
+  runtime: null
+  scope: project
+  owners:
+  - ./.apm/resources/repository-documentation-guidance
+  active_owner: ./.apm/resources/repository-documentation-guidance
+  content_hash: sha256:a385ee9844704a9c49e4d09ab0ca1c765173b3a8f88846d2cd36c024a9c59327
 - kind: project-relative
   target: claude
   value: .claude/skills/archdia
