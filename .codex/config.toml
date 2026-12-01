@@ -4,12 +4,6 @@ args = ["--from", "mcp-server-fetch==2026.11.27", "mcp-server-fetch"]
 
 [mcp_servers.fetch.env]
 
-[mcp_servers.kiao-files]
-command = "kiao-mcp-files"
-args = []
-
-[mcp_servers.kiao-files.env]
-
 [mcp_servers.markitdown]
 command = "uvx"
 args = ["--with", "azure-ai-contentunderstanding>=1.2.0b1", "--from", "markitdown-mcp==0.0.1a8", "markitdown-mcp"]
@@ -21,6 +15,12 @@ command = "npx"
 args = ["--yes", "@playwright/mcp@0.0.86", "--headless", "--isolated", "--browser", "chromium"]
 
 [mcp_servers.playwright.env]
+
+[mcp_servers.kiao-files]
+command = "kiao-mcp-files"
+args = []
+
+[mcp_servers.kiao-files.env]
 
 [mcp_servers.kiao-hybridflow]
 command = "kiao-mcp-hybridflow"

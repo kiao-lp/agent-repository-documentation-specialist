@@ -4,7 +4,7 @@ dependencies:
         - git: git@github.com:kiao-lp/mcp-files.git
           ref: v1.0.1
         - git: https://github.com/kiao-lp/mcp-hybridflow.git
-          ref: v2.4.0
+          ref: v2.6.0
         - path: ./.apm/resources/mcp-markitdown
         - path: ./.apm/resources/mcp-playwright
         - alias: archdia
@@ -15,7 +15,7 @@ dependencies:
           ref: v2.0.0
         - alias: hybridflow
           git: https://github.com/kiao-lp/skill-hybridflow.git
-          ref: v1.4.0
+          ref: v1.6.0
         - alias: kiao-adr
           git: https://github.com/kiao-lp/skill-kiao-adr.git
           ref: v1.0.1
@@ -34,4 +34,4 @@ name: agent-repository-documentation-specialist
 targets:
     - codex
     - claude
-version: 1.5.1
+version: 1.6.0
