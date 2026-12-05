@@ -34,4 +34,4 @@ name: agent-repository-documentation-specialist
 targets:
     - codex
     - claude
-version: 1.7.0
+version: 1.7.1
