@@ -12,7 +12,7 @@ dependencies:
           ref: v1.0.1
         - alias: beautiful-prose
           git: https://github.com/kiao-lp/skill-beautiful-prose.git
-          ref: v2.0.0
+          ref: v3.0.0
         - alias: hybridflow
           git: https://github.com/kiao-lp/skill-hybridflow.git
           ref: v1.6.0
@@ -34,4 +34,4 @@ name: agent-repository-documentation-specialist
 targets:
     - codex
     - claude
-version: 1.6.0
+version: 1.7.0
